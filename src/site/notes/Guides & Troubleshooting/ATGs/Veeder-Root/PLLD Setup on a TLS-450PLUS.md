@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/guides-and-troubleshooting/at-gs/veeder-root/plld-setup-on-a-tls-450-plus/","tags":["Veeder-Root","gardenEntry"],"dg-note-properties":{"tags":["Veeder-Root","gardenEntry"],"topic":null,"date":"2026-05-21"}}
+{"dg-publish":true,"permalink":"/guides-and-troubleshooting/at-gs/veeder-root/plld-setup-on-a-tls-450-plus/","tags":["Veeder-Root"],"dg-note-properties":{"tags":["Veeder-Root"],"topic":null,"date":"2026-05-21"}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/guides-and-troubleshooting/at-gs/evo/rcs-evo/","tags":["Evo","Electrical","gardenEntry"],"dg-note-properties":{"tags":["Evo","Electrical","gardenEntry"],"topic":null,"date":"2026-05-21"}}
+{"dg-publish":true,"permalink":"/guides-and-troubleshooting/at-gs/evo/rcs-evo/","tags":["Evo","Electrical"],"dg-note-properties":{"tags":["Evo","Electrical"],"topic":null,"date":"2026-05-21"}}
 ---
 
 ## **-----------------------------𐂿 General Information-----------------------------**

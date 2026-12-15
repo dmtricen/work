@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/guides-and-troubleshooting/at-gs/evo/multiplexer/","tags":["Evo","SumpEquipment","gardenEntry"],"dg-note-properties":{"tags":["Evo","SumpEquipment","gardenEntry"],"topic":null,"date":"2026-05-21"}}
+{"dg-publish":true,"permalink":"/guides-and-troubleshooting/at-gs/evo/multiplexer/","tags":["Evo","SumpEquipment"],"dg-note-properties":{"tags":["Evo","SumpEquipment"],"topic":null,"date":"2026-05-21"}}
 ---
 
 ## **-----------------------------𐂿 General Information-----------------------------**

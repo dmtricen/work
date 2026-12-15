@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/guides-and-troubleshooting/at-gs/veeder-root/veeder-root-tls/","tags":["Veeder-Root","gardenEntry"],"dg-note-properties":{"tags":["Veeder-Root","gardenEntry"],"share_link":"https://share.note.sx/y5b3tz8h","share_updated":"2026-04-06T16:35:05-04:00","topic":null,"date":"2026-05-21"}}
+{"dg-publish":true,"permalink":"/guides-and-troubleshooting/at-gs/veeder-root/veeder-root-tls/","tags":["Veeder-Root"],"dg-note-properties":{"tags":["Veeder-Root"],"share_link":"https://share.note.sx/y5b3tz8h","share_updated":"2026-04-06T16:35:05-04:00","topic":null,"date":"2026-05-21"}}
 ---
 
 > [!INFO]- Veeder-Root TLS-350 Manual

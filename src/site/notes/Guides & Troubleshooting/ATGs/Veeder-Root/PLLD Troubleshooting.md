@@ -5,7 +5,7 @@
 > [!INFO]- PLLD Troubleshooting Guide
 > [[PLLD Troubleshooting .PDF]] 
 > 
-> ![[PLLD Troubleshooting .PDF]] 
+
 
 
 ## **-----------------------------𐂿 General Information-----------------------------**

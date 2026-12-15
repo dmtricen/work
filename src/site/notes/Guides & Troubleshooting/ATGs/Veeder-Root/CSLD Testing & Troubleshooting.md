@@ -5,7 +5,7 @@
 > [!INFO]- CSLD Troubleshooting Guide
 > [CSLD Troubleshooting .pdf](/img/user/Assets/PDFs/CSLD%20Troubleshooting%20.pdf)
 > 
-> <iframe src="/img/user/Assets/PDFs/CSLD%20Troubleshooting%20.pdf" width="100%" height="900px" title="CSLD Troubleshooting .pdf" style="border:1px solid #ccc;"></iframe>
+
 
 
 ## **-----------------------------𐂿 General Information-----------------------------**

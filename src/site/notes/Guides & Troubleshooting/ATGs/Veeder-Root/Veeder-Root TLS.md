@@ -5,12 +5,12 @@
 > [!INFO]- Veeder-Root TLS-350 Manual
 > [Veeder-Root TLS3XX.pdf](/img/user/Assets/PDFs/Veeder-Root%20TLS3XX.pdf)
 > 
-> <iframe src="/img/user/Assets/PDFs/Veeder-Root%20TLS3XX.pdf" width="100%" height="900px" title="Veeder-Root TLS3XX.pdf" style="border:1px solid #ccc;"></iframe>
+
 
 > [!INFO]- Veeder-Root TLS-450+ Manual
 > [Veeder-Root TLS-450+.pdf](/img/user/Assets/PDFs/Veeder-Root%20TLS-450+.pdf)
 > 
-> <iframe src="/img/user/Assets/PDFs/Veeder-Root%20TLS-450+.pdf" width="100%" height="900px" title="Veeder-Root TLS-450+.pdf" style="border:1px solid #ccc;"></iframe>
+
 
 ## **-----------------------------𐂿 General Information-----------------------------**
 

@@ -5,7 +5,7 @@
 > [!INFO]- A PDF is available for this information
 > [Bennett Legacy 3000 Manual.pdf](/img/user/Assets/PDFs/Bennett%20Legacy%203000%20Manual.pdf)
 > 
-> [[Bennett Legacy 3000 Manual.pdf|PDF too large to embed]]
+
 
 ## **-----------------------------𐂿 General Information-----------------------------**
 

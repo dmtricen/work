@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/guides-and-troubleshooting/pum-ps/gilbarco/dispensers-and-pumps/encore/gilbarco-dispenser-codes/","dg-note-properties":{"tags":[],"share_link":"https://share.note.sx/ivov71k4","share_updated":"2025-11-13T15:18:27-05:00"}}
+{"dg-publish":true,"permalink":"/guides-and-troubleshooting/pum-ps/gilbarco/dispensers-and-pumps/encore/gilbarco-dispenser-codes/","tags":["gardenEntry"],"dg-note-properties":{"tags":["gardenEntry"],"share_link":"https://share.note.sx/ivov71k4","share_updated":"2025-11-13T15:18:27-05:00"}}
 ---
 
 

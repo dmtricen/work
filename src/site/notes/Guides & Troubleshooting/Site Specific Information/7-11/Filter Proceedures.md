@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/guides-and-troubleshooting/site-specific-information/7-11/filter-proceedures/","dg-note-properties":{"tags":[]}}
+{"dg-publish":true,"permalink":"/guides-and-troubleshooting/site-specific-information/7-11/filter-proceedures/","tags":["gardenEntry"],"dg-note-properties":{"tags":["gardenEntry"]}}
 ---
 
 

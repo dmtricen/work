@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/guides-and-troubleshooting/site-specific-information/murphys/murphy-s-dispenser-security-proceedure/","dg-note-properties":{"tags":[],"share_link":"https://share.note.sx/omf7fw26","share_updated":"2026-04-01T14:42:39-04:00"}}
+{"dg-publish":true,"permalink":"/guides-and-troubleshooting/site-specific-information/murphys/murphy-s-dispenser-security-proceedure/","tags":["gardenEntry"],"dg-note-properties":{"tags":["gardenEntry"],"share_link":"https://share.note.sx/omf7fw26","share_updated":"2026-04-01T14:42:39-04:00"}}
 ---
 
 

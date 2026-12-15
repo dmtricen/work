@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/guides-and-troubleshooting/st-ps/stp-relays/ref-veeder-root-iq-control-box/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/guides-and-troubleshooting/st-ps/stp-relays/ref-veeder-root-iq-control-box/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
 

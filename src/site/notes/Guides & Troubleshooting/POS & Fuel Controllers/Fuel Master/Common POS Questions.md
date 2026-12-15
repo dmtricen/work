@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/guides-and-troubleshooting/pos-and-fuel-controllers/fuel-master/common-pos-questions/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/guides-and-troubleshooting/pos-and-fuel-controllers/fuel-master/common-pos-questions/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
 What is a trigger pull and a table download?

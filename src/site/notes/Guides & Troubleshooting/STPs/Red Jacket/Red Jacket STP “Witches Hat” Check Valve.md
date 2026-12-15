@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/guides-and-troubleshooting/st-ps/red-jacket/red-jacket-stp-witches-hat-check-valve/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/guides-and-troubleshooting/st-ps/red-jacket/red-jacket-stp-witches-hat-check-valve/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
 ![Redjacket1.png](/img/user/Assets/Images/Redjacket1.png)

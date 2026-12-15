@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/guides-and-troubleshooting/pum-ps/gilbarco/dispensers-and-pumps/mechanical/handle-switch-reset-motor/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/guides-and-troubleshooting/pum-ps/gilbarco/dispensers-and-pumps/mechanical/handle-switch-reset-motor/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
 The inside of a reset assembly is made up of 4 major components. 
